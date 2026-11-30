@@ -6927,5 +6927,14 @@
     "upstream_id": "178d9aca-b55a-441d-89f7-aec7f9ad3fda",
     "upstream_slug": "quasar-1-2-358b",
     "release_date": "2026-10-07"
+  },
+  {
+    "id": "korea-telecom:midm-k-3-0-pro",
+    "name": "Mi:dm K 3.0 Pro",
+    "provider": "Korea Telecom",
+    "model_access": "unknown",
+    "upstream_id": "857c2ff4-8bc6-4ee3-9001-9d33dec2f3d3",
+    "upstream_slug": "midm-k-3-0-pro",
+    "release_date": "2026-11-29"
   }
 ]
