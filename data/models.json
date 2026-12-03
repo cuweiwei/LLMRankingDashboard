@@ -6954,5 +6954,23 @@
     "upstream_id": "d17d37b6-218d-4933-a82e-02a44da5d142",
     "upstream_slug": "amazon-ergo",
     "release_date": "2026-12-01"
+  },
+  {
+    "id": "openbmb:minicpm5-15b-a2-5b",
+    "name": "MiniCPM5-15B-A2.5B",
+    "provider": "OpenBMB",
+    "model_access": "unknown",
+    "upstream_id": "8d95d902-6b4e-476f-a3f8-3a77046385b3",
+    "upstream_slug": "minicpm5-15b-a2-5b",
+    "release_date": "2026-12-03"
+  },
+  {
+    "id": "tencent:tencent-hy4-flash",
+    "name": "Tencent Hy4 Flash",
+    "provider": "Tencent",
+    "model_access": "unknown",
+    "upstream_id": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
+    "upstream_slug": "tencent-hy4-flash",
+    "release_date": "2026-11-16"
   }
 ]
