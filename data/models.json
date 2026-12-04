@@ -6972,5 +6972,23 @@
     "upstream_id": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
     "upstream_slug": "tencent-hy4-flash",
     "release_date": "2026-11-16"
+  },
+  {
+    "id": "alibaba:qwen4-35b-a3b",
+    "name": "Qwen4 35B A3B (Xhigh)",
+    "provider": "Alibaba",
+    "model_access": "unknown",
+    "upstream_id": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
+    "upstream_slug": "qwen4-35b-a3b",
+    "release_date": "2026-12-04"
+  },
+  {
+    "id": "z-ai:glm-5-4",
+    "name": "GLM-5.4 (Max)",
+    "provider": "Z AI",
+    "model_access": "unknown",
+    "upstream_id": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+    "upstream_slug": "glm-5-4",
+    "release_date": "2026-12-02"
   }
 ]
