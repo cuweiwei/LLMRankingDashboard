@@ -7008,5 +7008,23 @@
     "upstream_id": "7658b3fe-bf11-42c1-a82b-05166eae1755",
     "upstream_slug": "ling-3-2-flash",
     "release_date": "2026-12-05"
+  },
+  {
+    "id": "z-ai:glm-5-4-low",
+    "name": "GLM-5.4 (Low)",
+    "provider": "Z AI",
+    "model_access": "unknown",
+    "upstream_id": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
+    "upstream_slug": "glm-5-4-low",
+    "release_date": "2026-12-02"
+  },
+  {
+    "id": "z-ai:glm-5-4-high",
+    "name": "GLM-5.4 (High)",
+    "provider": "Z AI",
+    "model_access": "unknown",
+    "upstream_id": "f2d8aa5d-0fc3-4596-815b-ee51d22b633b",
+    "upstream_slug": "glm-5-4-high",
+    "release_date": "2026-12-02"
   }
 ]
