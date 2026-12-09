@@ -7026,5 +7026,23 @@
     "upstream_id": "f2d8aa5d-0fc3-4596-815b-ee51d22b633b",
     "upstream_slug": "glm-5-4-high",
     "release_date": "2026-12-02"
+  },
+  {
+    "id": "meta:muse-ember-1-1",
+    "name": "Muse Ember 1.1 (Max)",
+    "provider": "Meta",
+    "model_access": "unknown",
+    "upstream_id": "77d3633a-0341-4326-965b-6dd3fc23cb55",
+    "upstream_slug": "muse-ember-1-1",
+    "release_date": "2026-12-08"
+  },
+  {
+    "id": "upstage:solar-mini-4-5",
+    "name": "Solar Mini 4.5",
+    "provider": "Upstage",
+    "model_access": "unknown",
+    "upstream_id": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
+    "upstream_slug": "solar-mini-4-5",
+    "release_date": "2026-12-08"
   }
 ]
