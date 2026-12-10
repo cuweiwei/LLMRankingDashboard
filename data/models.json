@@ -7044,5 +7044,50 @@
     "upstream_id": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
     "upstream_slug": "solar-mini-4-5",
     "release_date": "2026-12-08"
+  },
+  {
+    "id": "minimax:minimax-m4-medium",
+    "name": "MiniMax-M4 (Medium)",
+    "provider": "MiniMax",
+    "model_access": "unknown",
+    "upstream_id": "3f4da354-bff9-4ed7-97a2-2fdbaa3005b8",
+    "upstream_slug": "minimax-m4-medium",
+    "release_date": "2026-12-03"
+  },
+  {
+    "id": "nanbeige:nanbeige4-3-3b",
+    "name": "Nanbeige4.3-3B",
+    "provider": "Nanbeige",
+    "model_access": "unknown",
+    "upstream_id": "61b01ef1-bf47-428f-927a-9863c1a63598",
+    "upstream_slug": "nanbeige4-3-3b",
+    "release_date": "2026-12-10"
+  },
+  {
+    "id": "minimax:minimax-m4-xhigh",
+    "name": "MiniMax-M4 (Xhigh)",
+    "provider": "MiniMax",
+    "model_access": "unknown",
+    "upstream_id": "6ce80dcf-e45f-448b-b3e7-00a3109617eb",
+    "upstream_slug": "minimax-m4-xhigh",
+    "release_date": "2026-12-03"
+  },
+  {
+    "id": "minimax:minimax-m4-high",
+    "name": "MiniMax-M4 (High)",
+    "provider": "MiniMax",
+    "model_access": "unknown",
+    "upstream_id": "b3d91450-e480-47c1-b1dc-89d7caf309eb",
+    "upstream_slug": "minimax-m4-high",
+    "release_date": "2026-12-03"
+  },
+  {
+    "id": "minimax:minimax-m4-low",
+    "name": "MiniMax-M4 (Low)",
+    "provider": "MiniMax",
+    "model_access": "unknown",
+    "upstream_id": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
+    "upstream_slug": "minimax-m4-low",
+    "release_date": "2026-12-03"
   }
 ]
