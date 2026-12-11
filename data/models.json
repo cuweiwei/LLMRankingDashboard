@@ -7089,5 +7089,50 @@
     "upstream_id": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
     "upstream_slug": "minimax-m4-low",
     "release_date": "2026-12-03"
+  },
+  {
+    "id": "microsoft:mai-code-2",
+    "name": "MAI Code 2",
+    "provider": "Microsoft",
+    "model_access": "unknown",
+    "upstream_id": "17ea162c-86d3-46cb-8809-09fbc658e2aa",
+    "upstream_slug": "mai-code-2",
+    "release_date": "2026-11-17"
+  },
+  {
+    "id": "alibaba:qwen4-35b-a3b-high",
+    "name": "Qwen4 35B A3B (High)",
+    "provider": "Alibaba",
+    "model_access": "unknown",
+    "upstream_id": "1a71372e-1a52-40ea-a1c2-6b67b5790700",
+    "upstream_slug": "qwen4-35b-a3b-high",
+    "release_date": "2026-12-04"
+  },
+  {
+    "id": "alibaba:qwen4-35b-a3b-low",
+    "name": "Qwen4 35B A3B (Low)",
+    "provider": "Alibaba",
+    "model_access": "unknown",
+    "upstream_id": "4151e667-9456-4c94-907f-2526f9dc88af",
+    "upstream_slug": "qwen4-35b-a3b-low",
+    "release_date": "2026-12-04"
+  },
+  {
+    "id": "microsoft:mai-code-2-1",
+    "name": "MAI Code 2.1 (Max)",
+    "provider": "Microsoft",
+    "model_access": "unknown",
+    "upstream_id": "8b911410-c083-4fc9-99a1-333b89c2bfa8",
+    "upstream_slug": "mai-code-2-1",
+    "release_date": "2026-12-10"
+  },
+  {
+    "id": "alibaba:qwen4-35b-a3b-non-reasoning",
+    "name": "Qwen4 35B A3B (Non-reasoning)",
+    "provider": "Alibaba",
+    "model_access": "unknown",
+    "upstream_id": "d3592abd-9b12-48be-abef-69e77074771c",
+    "upstream_slug": "qwen4-35b-a3b-non-reasoning",
+    "release_date": "2026-12-04"
   }
 ]
