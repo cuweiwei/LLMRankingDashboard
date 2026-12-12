@@ -7134,5 +7134,77 @@
     "upstream_id": "d3592abd-9b12-48be-abef-69e77074771c",
     "upstream_slug": "qwen4-35b-a3b-non-reasoning",
     "release_date": "2026-12-04"
+  },
+  {
+    "id": "openai:gpt-6-3-astra-low",
+    "name": "GPT-6.3 Astra (Low)",
+    "provider": "OpenAI",
+    "model_access": "unknown",
+    "upstream_id": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
+    "upstream_slug": "gpt-6-3-astra-low",
+    "release_date": "2026-12-11"
+  },
+  {
+    "id": "openai:gpt-6-3-astra",
+    "name": "GPT-6.3 Astra (Max)",
+    "provider": "OpenAI",
+    "model_access": "unknown",
+    "upstream_id": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
+    "upstream_slug": "gpt-6-3-astra",
+    "release_date": "2026-12-11"
+  },
+  {
+    "id": "openai:gpt-6-3-astra-xhigh",
+    "name": "GPT-6.3 Astra (Xhigh)",
+    "provider": "OpenAI",
+    "model_access": "unknown",
+    "upstream_id": "259b56fc-e0f5-47e6-9021-6ee474af7520",
+    "upstream_slug": "gpt-6-3-astra-xhigh",
+    "release_date": "2026-12-11"
+  },
+  {
+    "id": "moss-ai:nex-n3-flash-preview",
+    "name": "Nex N3-Flash-Preview (max)",
+    "provider": "MOSS AI",
+    "model_access": "unknown",
+    "upstream_id": "3ce3af31-cf8d-4d1e-ab9a-d15ea6d354fc",
+    "upstream_slug": "nex-n3-flash-preview",
+    "release_date": "2026-12-11"
+  },
+  {
+    "id": "openai:gpt-6-3-astra-persistent",
+    "name": "GPT-6.3 Astra (Persistent)",
+    "provider": "OpenAI",
+    "model_access": "unknown",
+    "upstream_id": "3fcc54ac-145a-4c15-8d8b-59728c07c526",
+    "upstream_slug": "gpt-6-3-astra-persistent",
+    "release_date": "2026-12-11"
+  },
+  {
+    "id": "openai:gpt-6-3-astra-high",
+    "name": "GPT-6.3 Astra (High)",
+    "provider": "OpenAI",
+    "model_access": "unknown",
+    "upstream_id": "76111b32-7646-4ecc-8b47-441b4cac4103",
+    "upstream_slug": "gpt-6-3-astra-high",
+    "release_date": "2026-12-11"
+  },
+  {
+    "id": "openai:gpt-6-3-astra-medium",
+    "name": "GPT-6.3 Astra (Medium)",
+    "provider": "OpenAI",
+    "model_access": "unknown",
+    "upstream_id": "8bab92b8-d8af-4816-acd1-0e8620b7612c",
+    "upstream_slug": "gpt-6-3-astra-medium",
+    "release_date": "2026-12-11"
+  },
+  {
+    "id": "reflection:reflection-beam-2-0-pre-rl-checkpoint",
+    "name": "Beam 2.0 (Pre-RL Checkpoint)",
+    "provider": "Reflection",
+    "model_access": "unknown",
+    "upstream_id": "ebc6fe75-1350-43c7-b456-63c3a959bdee",
+    "upstream_slug": "reflection-beam-2-0-pre-rl-checkpoint",
+    "release_date": "2026-12-11"
   }
 ]
