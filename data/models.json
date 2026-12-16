@@ -5826,7 +5826,7 @@
     "name": "DeepSeek V4.1 Flash (Reasoning, Max Effort)",
     "provider": "DeepSeek",
     "model_access": "unknown",
-    "upstream_id": "dbe7c625-3100-4463-b479-a228c41f75dd",
+    "upstream_id": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
     "upstream_slug": "deepseek-v4-1-flash",
     "release_date": "2026-09-10"
   },
@@ -7206,5 +7206,14 @@
     "upstream_id": "ebc6fe75-1350-43c7-b456-63c3a959bdee",
     "upstream_slug": "reflection-beam-2-0-pre-rl-checkpoint",
     "release_date": "2026-12-11"
+  },
+  {
+    "id": "deepseek:deepseek-v4-1-flash-0910",
+    "name": "DeepSeek V4.1 Flash (Max)",
+    "provider": "DeepSeek",
+    "model_access": "unknown",
+    "upstream_id": "dbe7c625-3100-4463-b479-a228c41f75dd",
+    "upstream_slug": "deepseek-v4-1-flash-0910",
+    "release_date": "2026-09-10"
   }
 ]
