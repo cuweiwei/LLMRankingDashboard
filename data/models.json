@@ -7215,5 +7215,32 @@
     "upstream_id": "dbe7c625-3100-4463-b479-a228c41f75dd",
     "upstream_slug": "deepseek-v4-1-flash-0910",
     "release_date": "2026-09-10"
+  },
+  {
+    "id": "mistral:mistral-5-0-flash",
+    "name": "Mistral 5 Flash (Max)",
+    "provider": "Mistral",
+    "model_access": "unknown",
+    "upstream_id": "44cb7922-27b5-4333-b054-108e6178a519",
+    "upstream_slug": "mistral-5-0-flash",
+    "release_date": "2026-12-17"
+  },
+  {
+    "id": "mistral:mistral-5-0-nano",
+    "name": "Mistral 5 Nano (Max)",
+    "provider": "Mistral",
+    "model_access": "unknown",
+    "upstream_id": "50945556-858a-4154-83e5-8a9d0a211eae",
+    "upstream_slug": "mistral-5-0-nano",
+    "release_date": "2026-12-17"
+  },
+  {
+    "id": "thinking-machines:inkling-interaction",
+    "name": "Inkling Interaction",
+    "provider": "Thinking Machines",
+    "model_access": "unknown",
+    "upstream_id": "86143cec-92ed-42dc-98ab-222062133229",
+    "upstream_slug": "inkling-interaction",
+    "release_date": "2026-12-17"
   }
 ]
