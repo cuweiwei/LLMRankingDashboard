@@ -7242,5 +7242,77 @@
     "upstream_id": "86143cec-92ed-42dc-98ab-222062133229",
     "upstream_slug": "inkling-interaction",
     "release_date": "2026-12-17"
+  },
+  {
+    "id": "kimi:kimi-k3-1-pro-high",
+    "name": "Kimi K3.1 Pro (High)",
+    "provider": "Kimi",
+    "model_access": "unknown",
+    "upstream_id": "2b290c78-dce3-433a-b75b-567399a84909",
+    "upstream_slug": "kimi-k3-1-pro-high",
+    "release_date": "2026-10-23"
+  },
+  {
+    "id": "google:gemini-helium-high",
+    "name": "Gemini Helium (High)",
+    "provider": "Google",
+    "model_access": "unknown",
+    "upstream_id": "2d6fe409-b577-4a78-9a14-1945c8bb47ce",
+    "upstream_slug": "gemini-helium-high",
+    "release_date": "2026-12-18"
+  },
+  {
+    "id": "google:gemini-helium-low",
+    "name": "Gemini Helium (Low)",
+    "provider": "Google",
+    "model_access": "unknown",
+    "upstream_id": "497fca04-bd63-40c4-a28f-346bbe8d57fe",
+    "upstream_slug": "gemini-helium-low",
+    "release_date": "2026-12-18"
+  },
+  {
+    "id": "meta:muse-glimmer-1-5",
+    "name": "Muse Glimmer 1.5 (Xhigh)",
+    "provider": "Meta",
+    "model_access": "unknown",
+    "upstream_id": "79f4d93a-79c0-45cb-a5b0-7435a23ed35a",
+    "upstream_slug": "muse-glimmer-1-5",
+    "release_date": "2026-12-18"
+  },
+  {
+    "id": "google:gemini-helium-medium",
+    "name": "Gemini Helium (Medium)",
+    "provider": "Google",
+    "model_access": "unknown",
+    "upstream_id": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
+    "upstream_slug": "gemini-helium-medium",
+    "release_date": "2026-12-18"
+  },
+  {
+    "id": "google:gemini-helium-minimal",
+    "name": "Gemini Helium (Minimal)",
+    "provider": "Google",
+    "model_access": "unknown",
+    "upstream_id": "a862575e-913e-4fa0-b3db-910544ed70bc",
+    "upstream_slug": "gemini-helium-minimal",
+    "release_date": "2026-12-18"
+  },
+  {
+    "id": "deepseek:deepseek-v4-1-flash-1214-high",
+    "name": "DeepSeek V4.1 Flash 1214 (High)",
+    "provider": "DeepSeek",
+    "model_access": "unknown",
+    "upstream_id": "e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0",
+    "upstream_slug": "deepseek-v4-1-flash-1214-high",
+    "release_date": "2026-12-14"
+  },
+  {
+    "id": "google:gemini-helium",
+    "name": "Gemini Helium (Xhigh)",
+    "provider": "Google",
+    "model_access": "unknown",
+    "upstream_id": "ea1d8234-bcd1-4106-98dd-e0cc5570011d",
+    "upstream_slug": "gemini-helium",
+    "release_date": "2026-12-18"
   }
 ]
