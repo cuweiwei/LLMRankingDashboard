@@ -7314,5 +7314,140 @@
     "upstream_id": "ea1d8234-bcd1-4106-98dd-e0cc5570011d",
     "upstream_slug": "gemini-helium",
     "release_date": "2026-12-18"
+  },
+  {
+    "id": "meta:muse-ember-1-1-high",
+    "name": "Muse Ember 1.1 (High)",
+    "provider": "Meta",
+    "model_access": "unknown",
+    "upstream_id": "0149249d-beff-42ff-86b7-0282a10d3560",
+    "upstream_slug": "muse-ember-1-1-high",
+    "release_date": "2026-12-08"
+  },
+  {
+    "id": "anthropic:claude-sonnet-5-6-low",
+    "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+    "provider": "Anthropic",
+    "model_access": "unknown",
+    "upstream_id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
+    "upstream_slug": "claude-sonnet-5-6-low",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "anthropic:claude-opus-5-6-medium",
+    "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+    "provider": "Anthropic",
+    "model_access": "unknown",
+    "upstream_id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
+    "upstream_slug": "claude-opus-5-6-medium",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "anthropic:claude-sonnet-5-6",
+    "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+    "provider": "Anthropic",
+    "model_access": "unknown",
+    "upstream_id": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
+    "upstream_slug": "claude-sonnet-5-6",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "anthropic:claude-sonnet-5-6-xhigh",
+    "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+    "provider": "Anthropic",
+    "model_access": "unknown",
+    "upstream_id": "48835014-e7ce-46c1-b892-c0c32a1cb157",
+    "upstream_slug": "claude-sonnet-5-6-xhigh",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "anthropic:claude-sonnet-5-6-high",
+    "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+    "provider": "Anthropic",
+    "model_access": "unknown",
+    "upstream_id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
+    "upstream_slug": "claude-sonnet-5-6-high",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "anthropic:claude-opus-5-6-xhigh",
+    "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+    "provider": "Anthropic",
+    "model_access": "unknown",
+    "upstream_id": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
+    "upstream_slug": "claude-opus-5-6-xhigh",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "openai:gpt-6-3-astra-default-system-prompt",
+    "name": "GPT-6.3 Astra (Max, Default System Prompt)",
+    "provider": "OpenAI",
+    "model_access": "unknown",
+    "upstream_id": "57897275-148e-49b5-8004-e2559f729d7f",
+    "upstream_slug": "gpt-6-3-astra-default-system-prompt",
+    "release_date": "2026-12-11"
+  },
+  {
+    "id": "subquadratic:subq-savant-1-5",
+    "name": "SubQ Savant 1.5",
+    "provider": "Subquadratic",
+    "model_access": "unknown",
+    "upstream_id": "73d020ae-d00f-4285-b185-d163d464b33c",
+    "upstream_slug": "subq-savant-1-5",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "anthropic:claude-opus-5-6-high",
+    "name": "Claude Opus 5.6 (High, Default Fallback)",
+    "provider": "Anthropic",
+    "model_access": "unknown",
+    "upstream_id": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
+    "upstream_slug": "claude-opus-5-6-high",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "kimi:kimi-k3-2-flash",
+    "name": "Kimi K3.2 Flash",
+    "provider": "Kimi",
+    "model_access": "unknown",
+    "upstream_id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
+    "upstream_slug": "kimi-k3-2-flash",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "anthropic:claude-opus-5-6",
+    "name": "Claude Opus 5.6 (Max, Default Fallback)",
+    "provider": "Anthropic",
+    "model_access": "unknown",
+    "upstream_id": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
+    "upstream_slug": "claude-opus-5-6",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "anthropic:claude-opus-5-6-low",
+    "name": "Claude Opus 5.6 (Low, Default Fallback)",
+    "provider": "Anthropic",
+    "model_access": "unknown",
+    "upstream_id": "a4420f12-6102-455f-a699-d3fd4487be86",
+    "upstream_slug": "claude-opus-5-6-low",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "anthropic:claude-sonnet-5-6-medium",
+    "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+    "provider": "Anthropic",
+    "model_access": "unknown",
+    "upstream_id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
+    "upstream_slug": "claude-sonnet-5-6-medium",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "meta:muse-ember-1-1-xhigh",
+    "name": "Muse Ember 1.1 (Xhigh)",
+    "provider": "Meta",
+    "model_access": "unknown",
+    "upstream_id": "eeca496e-b9fa-4290-b47c-2ab23e1bfd87",
+    "upstream_slug": "muse-ember-1-1-xhigh",
+    "release_date": "2026-12-08"
   }
 ]
