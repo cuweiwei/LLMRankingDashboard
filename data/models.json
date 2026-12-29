@@ -6088,7 +6088,7 @@
     "provider": "DeepSeek",
     "model_access": "unknown",
     "upstream_id": "73c96f99-0de3-4668-a4bd-b106a0fe18f2",
-    "upstream_slug": "deepseek-v4-1-flash-non-reasoning",
+    "upstream_slug": "deepseek-v4-1-flash-0910-non-reasoning",
     "release_date": "2026-09-10"
   },
   {
@@ -7467,5 +7467,50 @@
     "upstream_id": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
     "upstream_slug": "ling-3-3-flash",
     "release_date": "2026-12-25"
+  },
+  {
+    "id": "kimi:kimi-k3-2-flash-low",
+    "name": "Kimi K3.2 Flash (Low)",
+    "provider": "Kimi",
+    "model_access": "unknown",
+    "upstream_id": "02b01c84-c06e-4906-b3c7-648445538cad",
+    "upstream_slug": "kimi-k3-2-flash-low",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "deepseek:deepseek-v4-1-flash-low",
+    "name": "DeepSeek V4.1 Flash 1214 (Low)",
+    "provider": "DeepSeek",
+    "model_access": "unknown",
+    "upstream_id": "331ed8b8-a684-44db-a1a3-019686db1dda",
+    "upstream_slug": "deepseek-v4-1-flash-low",
+    "release_date": "2026-12-14"
+  },
+  {
+    "id": "kimi:kimi-k3-2-flash-medium",
+    "name": "Kimi K3.2 Flash (Medium)",
+    "provider": "Kimi",
+    "model_access": "unknown",
+    "upstream_id": "7a3ce728-c809-4c53-a207-720d0a24c114",
+    "upstream_slug": "kimi-k3-2-flash-medium",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "kimi:kimi-k3-2-flash-high",
+    "name": "Kimi K3.2 Flash (High)",
+    "provider": "Kimi",
+    "model_access": "unknown",
+    "upstream_id": "8bcfc967-af28-48bc-b5a7-1ac3cc693d6e",
+    "upstream_slug": "kimi-k3-2-flash-high",
+    "release_date": "2026-12-21"
+  },
+  {
+    "id": "kimi:kimi-k3-2-flash-xhigh",
+    "name": "Kimi K3.2 Flash (Xhigh)",
+    "provider": "Kimi",
+    "model_access": "unknown",
+    "upstream_id": "b36a1ebd-b5f3-439c-acd6-1384171db8ed",
+    "upstream_slug": "kimi-k3-2-flash-xhigh",
+    "release_date": "2026-12-21"
   }
 ]
