@@ -7512,5 +7512,14 @@
     "upstream_id": "b36a1ebd-b5f3-439c-acd6-1384171db8ed",
     "upstream_slug": "kimi-k3-2-flash-xhigh",
     "release_date": "2026-12-21"
+  },
+  {
+    "id": "china-telecom-ai:xing4-1-flash",
+    "name": "Xing4.1-flash",
+    "provider": "China Telecom AI",
+    "model_access": "unknown",
+    "upstream_id": "f9c14b37-4c59-403e-8eb8-c5574b191cbc",
+    "upstream_slug": "xing4-1-flash",
+    "release_date": "2026-12-30"
   }
 ]
