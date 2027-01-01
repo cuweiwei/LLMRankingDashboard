@@ -7521,5 +7521,41 @@
     "upstream_id": "f9c14b37-4c59-403e-8eb8-c5574b191cbc",
     "upstream_slug": "xing4-1-flash",
     "release_date": "2026-12-30"
+  },
+  {
+    "id": "spacex:grok-5-high",
+    "name": "Grok 5 (High)",
+    "provider": "SpaceX",
+    "model_access": "unknown",
+    "upstream_id": "7b62153e-a8ed-46cc-b630-e48f8ea6cc67",
+    "upstream_slug": "grok-5-high",
+    "release_date": "2026-12-31"
+  },
+  {
+    "id": "spacex:grok-5-medium",
+    "name": "Grok 5 (Medium)",
+    "provider": "SpaceX",
+    "model_access": "unknown",
+    "upstream_id": "a765ad9c-d5ad-401a-bfeb-23164f5e9d86",
+    "upstream_slug": "grok-5-medium",
+    "release_date": "2026-12-31"
+  },
+  {
+    "id": "spacex:grok-5",
+    "name": "Grok 5 (Max)",
+    "provider": "SpaceX",
+    "model_access": "unknown",
+    "upstream_id": "bdf5e5d1-4b0b-4324-b7af-b72549b1fd27",
+    "upstream_slug": "grok-5",
+    "release_date": "2026-12-31"
+  },
+  {
+    "id": "spacex:grok-5-low",
+    "name": "Grok 5 (Low)",
+    "provider": "SpaceX",
+    "model_access": "unknown",
+    "upstream_id": "c13a93ac-6049-4e35-88bb-82eab56800c3",
+    "upstream_slug": "grok-5-low",
+    "release_date": "2026-12-31"
   }
 ]
